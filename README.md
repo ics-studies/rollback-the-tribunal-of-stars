@@ -1,8 +1,8 @@
 # Rollback: The Tribunal of Stars
 
-**Status:** In development  
-**Genre:** Narrative decision simulation  
-**Studio:** Stewardship Studio / 看护者工作室
+- **Status:** In development
+- **Genre:** Narrative decision simulation
+- **Studio:** Stewardship Studio / 看护者工作室
 
 ![Rollback: The Tribunal of Stars gameplay](assets/screenshot-01.png)
 
