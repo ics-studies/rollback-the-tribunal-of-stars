@@ -16,7 +16,7 @@ A seven-chapter interactive work about authority, reversibility and the institut
 
 - Not yet publicly released · English entry under final verification
 - Development update
-- ICS game hub: <https://ics-studies.org/en/games>
+- ICS game portfolio: <https://github.com/ics-studies/stewardship-studio>
 
 ## Release boundary
 
