@@ -2,7 +2,7 @@
 
 **Genre:** Narrative decision simulation  
 **Studio:** Stewardship Studio  
-**Status:** In development
+**Status:** Free prologue demo available
 
 ## Short description
 
@@ -10,7 +10,7 @@ A century of rulings can be revised. The record remembers every return.
 
 ## Longer description
 
-A seven-chapter interactive work about authority, reversibility and the institutions that can change their own decisions. The current build remains a private test candidate; no complete commercial build or public demo is distributed from this repository.
+A seven-chapter interactive work about authority, reversibility and the institutions that can change their own decisions. The public demo contains the complete prologue; later chapters and the commercial edition are not included.
 
 ## Assets
 

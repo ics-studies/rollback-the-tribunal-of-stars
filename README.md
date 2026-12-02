@@ -1,6 +1,6 @@
 # Rollback: The Tribunal of Stars
 
-- **Status:** In development
+- **Status:** Free prologue demo available
 - **Genre:** Narrative decision simulation
 - **Studio:** Stewardship Studio / 看护者工作室
 
@@ -10,12 +10,12 @@
 
 A century of rulings can be revised. The record remembers every return.
 
-A seven-chapter interactive work about authority, reversibility and the institutions that can change their own decisions. The current build remains a private test candidate; no complete commercial build or public demo is distributed from this repository.
+A seven-chapter interactive work about authority, reversibility and the institutions that can change their own decisions. The public demo contains the complete prologue; later chapters and the commercial edition are not included.
 
 ## Availability
 
-- Not yet publicly released · English entry under final verification
-- Development update
+- Complete prologue · about 7 minutes · offline · later chapters excluded
+- [Download the free prologue demo](https://github.com/ics-studies/rollback-the-tribunal-of-stars/releases/tag/v0.1.0-demo.1)
 - ICS game portfolio: <https://github.com/ics-studies/stewardship-studio>
 
 ## Release boundary
